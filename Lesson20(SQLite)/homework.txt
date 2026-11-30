@@ -1,0 +1,21 @@
+CREATE TABLE students (
+    id INTEGER PRIMARY KEY,
+    name TEXT,
+    birthyear INTEGER,
+    grade INTEGER
+);
+
+-- Add student
+INSERT INTO students VALUES (1, 'Ali', 2008, 11);
+
+-- Show all students
+SELECT * FROM students;
+
+-- Find student by ID
+SELECT * FROM students WHERE id = 1;
+
+-- Change grade
+UPDATE students SET grade = 12 WHERE id = 1;
+
+-- Delete student
+DELETE FROM students WHERE id = 1;
