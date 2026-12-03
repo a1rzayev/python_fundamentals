@@ -1,0 +1,12 @@
+\d - digit (any digit - цифра)
+\D - not digit
+\w - letter, digit or underline(_)
+\s - space
+. - any character
++ - one or more times (exmpl: \d+)
+* - none or more times (exmpl: \d*)
+? - none or one time (exmpl: colo?r)
+{n} - exactly "n" times
+{n,m} - from "n" to "m" times (assigning boundaries)
+^ - start of the string (exampl: ^Hello)
+$ - end of the string (exampl: world$)
