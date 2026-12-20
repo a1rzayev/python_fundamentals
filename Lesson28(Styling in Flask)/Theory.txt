@@ -1,0 +1,2 @@
+ID      >   Class        >      Tag     >      *
+[Name]  >  [Occupation]  >  [Creature]  >  Everything!

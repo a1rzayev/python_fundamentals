@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <!-- url_for() - function to create route(url) for folder and file mentioned-->
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <div class="container" id="dashboard-container">
+        <h1>Welcome, {{ username }}!</h1>
+
+        <p>You are successfully logged in!!!!</p>
+
+        <a href="/logout">Logout</a>
+    </div>
+</body>
+
+</html>
